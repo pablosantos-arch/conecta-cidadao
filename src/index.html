@@ -11,8 +11,8 @@
 <body class="bg-gray-50 text-gray-800 font-sans">
 
     <!-- NAVBAR -->
-    <header class=" top-0 bg-white">
-        <div class="container mx-auto flex justify-between px-4 md:px-12 py-4">
+    <header class=" top-0 bg-white sticky z-50">
+        <div class="container mx-auto flex justify-between px-4 md:px-12 py-4 relative">
             
             <!-- Logo Conecta Cidadão -->
             <a href="#" class="flex items-center gap-3">
@@ -24,10 +24,21 @@
                 </div>
             </a>
 
-            <!-- Botão Hambúrguer do prof. -->
-            <div class="md:hidden text-gov-blue text-2xl cursor-pointer">
-                <i class="fas fa-bars"></i>
-            </div>
+            <!-- Botão mobile amburguer --> 
+            <details class="md:hidden">
+                <summary class="list-none text-gov-blue text-2xl cursor-pointer [&::-webkit-details-marker]:hidden">
+                    <i class="fas fa-bars"></i>
+                </summary>
+                
+                <nav class="absolute left-0 right-0 top-full bg-white border-t border-gray-100 shadow-md px-6 py-4">
+                    <ul class="flex flex-col space-y-4 font-semibold text-sm text-gray-700">
+                        <li><a href="#inicio" class="block hover:text-gov-blue transition">Início</a></li>
+                        <li><a href="#sobre" class="block hover:text-gov-blue transition">Sobre o Tema</a></li>
+                        <li><a href="#dados" class="block hover:text-gov-blue transition">Dados e Estatísticas</a></li>
+                        <li><a href="#denuncia" class="block text-gov-red font-bold transition">Canais de Denúncia</a></li>
+                    </ul>
+                </nav>
+            </details>
 
             <!-- Menu Desktop (Escondido no Mobile)-->
             <nav class="hidden md:flex">
